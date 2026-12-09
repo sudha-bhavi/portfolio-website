@@ -268,6 +268,34 @@ export const personalProjects = [
     ],
     tech: ["ASP.NET Core", "JavaScript", "SQL"],
   },
+  {
+    title: "ChartTrail",
+    status: "Completed",
+    deployed: false,
+    summary:
+      "A FHIR R4 patient timeline and search API over synthetic data. A .NET 10 API imports Synthea patient bundles into PostgreSQL and serves FHIR-style search that returns searchset Bundles and OperationOutcome errors, with a CapabilityStatement at /metadata. A React and TypeScript app puts each patient's visits, medications and lab results on one timeline, with a lab trend chart. Integration tests run the real API against a throwaway PostgreSQL container, and CI runs on GitHub Actions. Synthetic data only; a portfolio project, not a certified FHIR server, and not deployed.",
+    repo: "https://github.com/sudha-bhavi/charttrail",
+    liveUrl: "",
+    // Screenshots come from the project's own README. Synthetic data only.
+    imageHost: "localhost · synthetic Synthea data",
+    images: [
+      {
+        src: "/projects/charttrail-labchart.png",
+        alt: "ChartTrail patient search with a lab trend chart of LDL cholesterol results over time, above the patient's timeline",
+        caption: "Lab trend chart for one patient",
+        width: 625,
+        height: 575,
+      },
+      {
+        src: "/projects/charttrail-timeline.png",
+        alt: "ChartTrail patient timeline listing visits, medications and lab results by date",
+        caption: "One timeline of visits, medications and labs",
+        width: 700,
+        height: 750,
+      },
+    ],
+    tech: [".NET 10", "FHIR R4", "PostgreSQL", "React", "TypeScript", "Testcontainers", "GitHub Actions"],
+  },
 ];
 
 // Case studies. Each section is optional: a heading is shown only when its field has content.
@@ -371,7 +399,7 @@ export const skillCategories = [
   },
   {
     title: "Healthcare & Leadership",
-    skills: ["eCQM / HEDIS", "Transitional Care Management (TCM)", "HIPAA", "RPM", "EHR/EMR integration", "Technical team leadership", "Mentoring", "Code reviews"],
+    skills: ["eCQM / HEDIS", "Transitional Care Management (TCM)", "HIPAA", "RPM", "EHR/EMR integration", "HL7 FHIR R4", "Technical team leadership", "Mentoring", "Code reviews"],
   },
 ];
 

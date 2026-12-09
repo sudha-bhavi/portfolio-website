@@ -101,7 +101,7 @@ export default function Hero() {
                 <dt className="text-slate-500">Personal projects</dt>
                 <dd>
                   <a href="#projects" className="text-blue-300 hover:text-blue-200 font-medium">
-                    VeilGate, CareerCopilot and JobTracker, all completed →
+                    VeilGate, CareerCopilot, ChartTrail and JobTracker, all completed →
                   </a>
                 </dd>
               </div>
