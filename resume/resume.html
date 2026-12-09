@@ -18,7 +18,7 @@
   .role { font-weight: bold; margin-top: 2px; }
   .dates { color: #5b6b8a; font-weight: bold; }
   ul { margin: 1px 0 2px; padding-left: 16px; }
-  li { margin: 0 0 1px; }
+  li { margin: 0 0 1px; break-inside: avoid; }
   .edu { display: flex; justify-content: space-between; margin: 2px 0; }
   .edu b { font-weight: bold; }
 </style>
@@ -36,7 +36,7 @@
 <p><b>Languages &amp; Frameworks:</b> C#, .NET 8/9/10, .NET Core, ASP.NET Core Web API, ASP.NET MVC, SQL, React JS, JavaScript (ES6+), TypeScript, HTML5/CSS3, Tailwind CSS</p>
 <p><b>Architecture &amp; Cloud:</b> Microservices, Event-Driven Architecture, Kafka, RESTful APIs, Azure App Services, Azure Blob Storage, AWS S3, Docker, Nginx, Jenkins, GitHub Actions, Azure DevOps</p>
 <p><b>Data:</b> SQL Server, PostgreSQL, Redis, Entity Framework Core, Dapper</p>
-<p><b>Healthcare:</b> eCQM/HEDIS, Transitional Care Management (TCM), HIPAA, RPM, EHR/EMR integration</p>
+<p><b>Healthcare:</b> eCQM/HEDIS, Transitional Care Management (TCM), HIPAA, RPM, EHR/EMR integration, HL7 FHIR R4</p>
 
 <h2>PROFESSIONAL EXPERIENCE</h2>
 <div class="company">Garage Platform India Pvt Ltd <span class="dates">| Bengaluru, India</span></div>
@@ -67,6 +67,8 @@
 <h2>INDEPENDENT PROJECTS | JUN 2025 – PRESENT</h2>
 <ul>
   <li><b>VeilGate</b> (<a href="https://github.com/sudha-bhavi/veilgate">GitHub</a>, <a href="https://youtu.be/4_N9H2Wub1o">demo video</a>): multi-tenant gateway that masks PHI before text reaches a language model. .NET 10 API and React console on PostgreSQL with row-level security, a Kafka event pipeline, MFA and a hash-chained audit log, with CI including dependency and secret scanning. Ran my own penetration tests and fixed the five flaws they found, each with a regression test. Synthetic data only; not deployed.</li>
+  <li><b>ChartTrail</b> (<a href="https://github.com/sudha-bhavi/charttrail">GitHub</a>): FHIR R4 patient timeline and search API. A .NET 10 API imports synthetic Synthea bundles into PostgreSQL and serves FHIR-style search (searchset Bundles, OperationOutcome errors, CapabilityStatement), with a React and TypeScript timeline and lab trend chart. Integration tests run against a real PostgreSQL container (Testcontainers); CI on GitHub Actions. Synthetic data only; not deployed.</li>
+  <li><b>CareerCopilot</b> (<a href="https://github.com/sudha-bhavi/careercopilot">GitHub</a>): job-search workspace with a drag-and-drop application board, follow-up reminders and a dashboard, a resume-to-job-description skill matcher, and a city job search (Adzuna API) that ranks open jobs against a pasted resume. .NET 10 minimal API with EF Core and PostgreSQL, JWT sign-in with rate limiting, React and TypeScript UI, xUnit tests and GitHub Actions CI, packaged as a single Docker image.</li>
   <li><b>JobTracker</b> (<a href="https://github.com/sudha-bhavi/JobTracker">GitHub</a>): full-stack job application tracker, completed and deployed: ASP.NET Core API (JobTrackerApi) and JavaScript UI (JobTrackerUi).</li>
   <li><b>Personal portfolio</b> (<a href="https://sudhabhavi-portfolio.netlify.app/">site</a>, <a href="https://github.com/sudha-bhavi/portfolio-website">GitHub</a>): React and Vite site with Tailwind CSS, deployed on Netlify.</li>
 </ul>
